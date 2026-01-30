@@ -1,0 +1,80 @@
+# Build results
+bin/
+obj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Visual Studio Code
+*.code-workspace
+
+# Rider
+.idea/
+*.sln.iml
+
+# Local environment settings
+appsettings.Development.json
+appsettings.local.json
+launchSettings.json
+.env
+.env.local
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node modules (if using npm for frontend)
+node_modules/
+
+# npm/yarn
+package-lock.json
+yarn.lock
+
+# Frontend dependencies (managed by LibMan or package managers)
+wwwroot/lib/
+
+# Compiled files
+*.dll
+*.exe
+*.pdb
+*.ips4o
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# dotnet user secrets
+.user-secrets/
+
+# IDE
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+.idea/
+
+# OS
+Thumbs.db
